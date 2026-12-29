@@ -1,0 +1,25 @@
+{
+  "id": "ACT-002",
+  "checked": "2026-12-29",
+  "upstream": [
+    {
+      "original": "https://github.com/Sys-12Team/Game_SysPrograming_12team",
+      "folder": "game",
+      "commit": "b6c961b24449f94a7e707c1ce96c71bed2b902b3",
+      "commit_date": "2025-12-21"
+    },
+    {
+      "source": "desktop review",
+      "activity": "ACT-002",
+      "date": "2026-12-29",
+      "see": "DESKTOP_SOURCES.json"
+    }
+  ],
+  "files": {
+    "DESKTOP.md": "742eae8dda11ac830647bde61ad8b57a48ad586a38bbef8adcf49acfa07b750d",
+    "PROJECT_HISTORY.md": "5a682c3efcf96cd11bf6d75b00c8bed70b87d1b6b7e22e05cb98325ddcef2949",
+    "README.md": "9ed07832e9a90f1290e4a82f99d91a1611b82bcfa48221bdb0489a917d5a722c",
+    "SOURCES.json": "0a929399832ec5ffdb48f6efcd5788c842c8ba387ee8ce5ba18daf299cb38f35"
+  },
+  "base_archive": "e30fbc27feaf38f62f642cae63f60faeadd788b3"
+}

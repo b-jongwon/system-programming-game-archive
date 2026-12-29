@@ -25,3 +25,12 @@
 - game: excluded / large artifact; refer to original repository — 1개
 - game: excluded / local/private configuration or runtime records — 1개
 - game: included / snapshot — 38개
+
+
+## 2026-12-29 · 개발 기록 보완
+[검증 결과와 보관 범위](DESKTOP.md) · [출처](DESKTOP_SOURCES.json)
+
+
+## 데스크톱에서 확인한 내용
+
+검색 알고리즘은 최단 거리뿐 아니라 길이 없는 목적지를 다뤄야 한다. 한 입력으로 게임을 다시 시작했을 때 이전 스테이지의 이벤트와 입력 상태가 남는지도 확인할 항목이다.

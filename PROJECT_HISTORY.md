@@ -31,3 +31,11 @@ B1~5F 6개 스테이지, 비동기 장애물, 투사체·아이템, 시간 기�
 
 - 새 아카이브: [system-programming-game-archive](https://github.com/b-jongwon/system-programming-game-archive)
 - [Sys-12Team/Game_SysPrograming_12team](https://github.com/Sys-12Team/Game_SysPrograming_12team) → `game/`, 기준 커밋 `b6c961b24449f94a7e707c1ce96c71bed2b902b3` (2025-12-21)
+
+
+## 2026-12-29 · 추가 확인
+## 2026-12-29 · 데스크톱 대조
+
+### 팀 게임에서 분리해 설명할 부분
+
+본인 명의 64건은 전체 140건의 일부다. 경로 탐색, 난이도와 스테이지 변화, 종료 시 입력 환경을 돌려놓는 변경을 나누어 설명한다. BFS를 적용한 칸 이동과 입력 복구는 각각 게임 규칙과 실행 환경의 문제였다. 동일한 원본 HEAD를 재확인했다.
